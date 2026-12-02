@@ -21,8 +21,20 @@ const audio = {
         src: ["assets/audio/menu.m4a"],
         loop: true,
         autoplay: false,
+        volume: 0.7
+    }),
+    hover: new Howl({
+        src: ["assets/audio/hover.wav"],
+        loop: false,
+        autoplay: false,
         volume: 1
     }),
+    select: new Howl({
+        src: ["assets/audio/select.wav"],
+        loop: false,
+        autoplay: false,
+        volume: 1
+    })
 
 }
 export default audio;

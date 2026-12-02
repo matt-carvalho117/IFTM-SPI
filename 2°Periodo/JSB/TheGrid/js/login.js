@@ -1,6 +1,7 @@
 import trocarTela from "./telasControl.js";
 import intro from "./intro.js";
 import audio from "./audio.js";
+import menu from "./menu.js";
 
 document.getElementById("logar").addEventListener("click", loginUsuario);
 let btnSim = document.getElementById("btnSim");
@@ -38,14 +39,14 @@ function loginUsuario() {
 
         localStorage.setItem("Usuarios", JSON.stringify(usuarios));
         localStorage.setItem("Usuario-Logado", usuario.id);
-        localStorage.setItem("Usuario-Logado-Nome", usuario.nome);
 
         let progresso = JSON.parse(localStorage.getItem("Progresso")) || {};
 
         progresso[usuario.id] = {
-            dia: 0,
-            finais: [],
+            dia: 0, 
+            nome: usuario.nome,
             primeiraVez: true,
+            finais: [],
             infos: [],
             trofeus: []
         }
@@ -60,8 +61,9 @@ function loginUsuario() {
 
         if (usuarioEncontrado) {
             localStorage.setItem("Usuario-Logado", usuarioEncontrado.id);
-            trocarTela("login", "menu");
             audio.menu.play();
+            trocarTela("login", "menu");
+            menu();
         } else {
             mensagemInfo.textContent = "Usuario não encontrado, deseja cadastrar um novo usuario?"
             nomeTemp = nome;
@@ -84,14 +86,14 @@ function cadastroNovoUsuario() {
 
     localStorage.setItem("Usuarios", JSON.stringify(vetUsuariosSalvos));
     localStorage.setItem("Usuario-Logado", usuario.id);
-    localStorage.setItem("Usuario-Logado-Nome", usuario.nome);
 
     let progressoSalvo = JSON.parse(localStorage.getItem("Progresso")) || {};
 
     progressoSalvo[usuario.id] = {
         dia: 0,
-        finais: [],
+        nome: usuario.nome,
         primeiraVez: true,
+        finais: [],
         infos: [],
         trofeus: []
     }
@@ -145,6 +147,7 @@ function animacaoIntro() {
         clearTimeout(timer9500);
         clearTimeout(timer47000);
         audio.menu.play();
+        menu();
         trocarTela("intro", "menu");
 
     }, idMusica);
@@ -171,6 +174,6 @@ function pularIntro() {
     clearTimeout(timer47000);
 
     audio.musicaIntro.stop();
-
+    menu();
     trocarTela("intro", "menu");
 }

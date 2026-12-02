@@ -51,12 +51,12 @@ function carregarProgresso() {
 }
 
 function renderizar() {
-    const diaAtual = dias[indexDia];
-
+    
     if (indexDia >= dias.length) {
         campoFalas.textContent = "fim";
         return;
     }
+    const diaAtual = dias[indexDia];
 
     if (indexCena >= diaAtual.cenas.length) {
         indexDia++;
@@ -70,25 +70,24 @@ function renderizar() {
 
     switch (cenaAtual.tipo) {
         case "fala":
-            renderizarFalas(cenaAtual);
+            renderizarFalas(diaAtual, cenaAtual);
             break;
-
         case "opcao":
-            renderizarOpcoes(cenaAtual);
+            renderizarOpcoes(diaAtual, cenaAtual);
             break;
         case "narrador":
-            renderizarNarrador(cenaAtual);
+            renderizarNarrador(diaAtual, cenaAtual);
             break;
     }
 
 }
 
-function renderizarFalas(cena) {
+function renderizarFalas(dia, cena) {
     img1.hidden = false;
     img2.hidden = false;
     img1.src = "./assets/images/" + cena.img1;
     img2.src = "./assets/images/" + cena.img2;
-    background.style.backgroundImage = `url("./assets/images/${cena.background}")`;
+    background.style.backgroundImage = `url("./assets/images/${cena.background ||dia.backgroundPadrao}")`;
     campoNome.textContent = cena.personagem;
     campoFalas.textContent = cena.fala;
     op1.hidden = true;
@@ -96,8 +95,9 @@ function renderizarFalas(cena) {
     btnContinuar.hidden = false;
 }
 
-function renderizarOpcoes(cena) {
+function renderizarOpcoes(dia, cena) {
     campoNome.textContent = cena.personagem;
+    background.style.backgroundImage = `url("./assets/images/${cena.background ||dia.backgroundPadrao}")`;
     op1.hidden = false;
     op2.hidden = false;
     btnContinuar.hidden = true;
@@ -106,9 +106,10 @@ function renderizarOpcoes(cena) {
     op2.textContent = cena.opcoes[1].texto;
 }
 
-function renderizarNarrador(cena) {
+function renderizarNarrador(dia, cena) {
     img1.hidden = true;
     img2.hidden = true;
+    background.style.backgroundImage = `url("./assets/images/${cena.background ||dia.backgroundPadrao}")`;
     campoNome.textContent = cena.personagem;
     campoFalas.textContent = cena.fala;
     op1.hidden = true;
@@ -134,7 +135,7 @@ function escolher(cena, opcao) {
             img1.hidden = true;
             img2.hidden = true;
             campoNome.textContent = "Narrador";
-             background.style.backgroundImage = `url("./assets/images/${cena.opcoes[0].background}")`;
+            background.style.backgroundImage = `url("./assets/images/${cena.opcoes[0].background}")`;
             campoFalas.textContent = cena.opcoes[0].resposta;
             op1.hidden = true;
             op2.hidden = true;
@@ -145,6 +146,7 @@ function escolher(cena, opcao) {
             img1.hidden = true;
             img2.hidden = true;
             campoNome.textContent = "Narrador"
+            background.style.backgroundImage = `url("./assets/images/${cena.opcoes[1].background}")`;
             campoFalas.textContent = cena.opcoes[1].resposta;
             op1.hidden = true;
             op2.hidden = true;
@@ -153,4 +155,4 @@ function escolher(cena, opcao) {
     }
 }
 
-export default iniciar;
+export {iniciar, carregarProgresso};
