@@ -4,7 +4,7 @@ let progressoJogador;
 let indexDia;
 let indexCena;
 let finais;
-let infos;
+let escolhaFinal = "";
 let trofeus;
 let campoFalas = document.getElementById("falas");
 let campoNome = document.getElementById("nome");
@@ -123,7 +123,6 @@ function iniciar() {
     indexDia = progressoJogador.dia;
     indexCena = 0;
     finais = progressoJogador.finais;
-    infos = progressoJogador.infos;
     trofeus = progressoJogador.trofeus;
     renderizar();
 }
@@ -137,6 +136,7 @@ function escolher(cena, opcao) {
             campoNome.textContent = "Narrador";
             background.style.backgroundImage = `url("./assets/images/${cena.opcoes[0].background}")`;
             campoFalas.textContent = cena.opcoes[0].resposta;
+            escolhaFinal = cena.opcoes[0].final;
             op1.hidden = true;
             op2.hidden = true;
             btnContinuar.hidden = false;
@@ -148,10 +148,17 @@ function escolher(cena, opcao) {
             campoNome.textContent = "Narrador"
             background.style.backgroundImage = `url("./assets/images/${cena.opcoes[1].background}")`;
             campoFalas.textContent = cena.opcoes[1].resposta;
+            escolhaFinal = cena.opcoes[1].final;
             op1.hidden = true;
             op2.hidden = true;
             btnContinuar.hidden = false;
             break;
+    }
+}
+
+function final(){
+    switch (escolhaFinal) {
+        case "renegade":
     }
 }
 

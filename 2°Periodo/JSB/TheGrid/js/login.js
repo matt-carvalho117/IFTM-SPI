@@ -47,7 +47,6 @@ function loginUsuario() {
             nome: usuario.nome,
             primeiraVez: true,
             finais: [],
-            infos: [],
             trofeus: []
         }
         localStorage.setItem("Progresso", JSON.stringify(progresso));
@@ -94,7 +93,6 @@ function cadastroNovoUsuario() {
         nome: usuario.nome,
         primeiraVez: true,
         finais: [],
-        infos: [],
         trofeus: []
     }
 
