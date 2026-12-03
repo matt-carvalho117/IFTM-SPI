@@ -15,7 +15,7 @@ const dias = [
                 tipo: "narrador",
                 background: "black.jpg",
                 personagem: "O primeiro usuário",
-                fala: ""
+                fala: "E se existesse um lugar onde você pudesse ter tudo o que sempre sonhou? Um paraíso tão perfeito que você desejaria nunca mais sair dele. Mas, para permanecer lá, tivesse que abandonar tudo aqui, sua família, seus amigos, sua casa, seu trabalho... Você só pode fazer uma escolha e em ambas, você perde alguma coisa. Você iria ou ficaria?"
             },
             {
                 tipo: "fala",
