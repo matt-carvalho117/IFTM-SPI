@@ -1,19 +1,23 @@
 let Matt = { MattGrade: "Matt.png", MattNormal: "MattNormal.png" };
 let Gaia = { GaiaNormal: "GAIA.png" };
 let Isos = { Isos: "Isos.png" };
-let Andre = { AndreNormal: "Andre.jpg" };
-let Junior = { JuniorNormal: "Junior.jpg" };
-let Emily = { EmilyNormal: "Emily.jpg" };
-let Elisabeth = { ElizabethNormal: "Elizabeth.jpg" };
-let Pai = { PaiNormal: "Pai.jpg" };
+let Andre = { AndreNormal: "Andre.png" };
+let Junior = { JuniorNormal: "Junior.png" };
+let Emily = { EmilyNormal: "Emily.png" };
+let Elisabeth = { ElisabethNormal: "Lis.png" };
+let Pai = { PaiNormal: "Pai.png" };
+let Kayla = { KaylaNormal: "Kayla.png" };
+let Michelle = { MichelleNormal: "Michelle.png" };
+let Professora = { ProfessoraNormal: "Professora.png" };
+let Stephanie = { StephanieNormal: "Stephanie.png" };
 
 const dias = [
     {
-        backgroundPadrao: "background1.png",
+        backgroundPadrao: "grade.png",
         cenas: [
             {
                 tipo: "narrador",
-                background: "black.jpg",
+                background: "black.png",
                 personagem: "O primeiro usuário",
                 fala: "E se existesse um lugar onde você pudesse ter tudo o que sempre sonhou? Um paraíso tão perfeito que você desejaria nunca mais sair dele. Mas, para permanecer lá, tivesse que abandonar tudo aqui, sua família, seus amigos, sua casa, seu trabalho... Você só pode fazer uma escolha e em ambas, você perde alguma coisa. Você iria ou ficaria?"
             },
@@ -251,7 +255,7 @@ const dias = [
         ]
     },
     {
-        backgroundPadrao: "background1.png",
+        backgroundPadrao: "grade.png",
         cenas: [
             {
                 tipo: "fala",
@@ -280,6 +284,7 @@ const dias = [
             {
                 tipo: "narrador",
                 personagem: "Narrador",
+                background: "House.jpg",
                 fala: "Naquele dia, Matt estava tão intrigado e eufórico com tudo o que havia acontecido que não quis voltar para sua realidade e como o tempo passava diferente na Grade ele podia ficar bastante lá sem que sentissem sua ausência. "
             },
             {
@@ -338,6 +343,11 @@ const dias = [
                 personagem: "Narrador",
                 fala: "Matt e Gaia, relutantes assim mesmo, decidiram adentrar aquele portal, mesmo sem saber o que aconteceria a eles. "
             },
+        ]
+    },
+    {
+        backgroundPadrao: "CasaMatt.jpg",
+        cenas: [
             {
                 tipo: "fala",
                 img1: Matt.MattNormal,
@@ -652,6 +662,11 @@ const dias = [
                 personagem: "Narrador",
                 fala: "Ao entrar em uma rua bem longa Matt observava as casas e pessoas quando avistou não muito longe alguém que ele talvez conhecesse. "
             },
+        ]
+    },
+    {
+        backgroundPadrao: "Rua.jpg",
+        cenas: [
             {
                 tipo: "fala",
                 img1: Matt.MattNormal,
@@ -733,15 +748,15 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Pai.png",
-                "img2": "Matt.png",
+                img1: Pai.PaiNormal,
+                img2: Matt.MattNormal,
                 personagem: "Pai",
                 fala: "Ei, garoto, você está bem? Precisa de ajuda para levantar?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Pai.png",
+                img1: Matt.MattNormal,
+                img2: Pai.PaiNormal,
                 personagem: "Matt",
                 fala: "Não, não. Está tudo bem. Estou bem"
             },
@@ -757,15 +772,15 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Pai.png",
-                "img2": "Matt.png",
+                img1: Pai.PaiNormal,
+                img2: Matt.MattNormal,
                 personagem: "Pai",
                 fala: "Garoto melhor ficar sentado talvez tenha quebrado algo. Podemos te levar ao hospital."
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Pai.png",
+                img1: Matt.MattNormal,
+                img2: Pai.PaiNormal,
                 personagem: "Matt",
                 fala: "Não, não eu estou bem não se preocupem."
             },
@@ -793,6 +808,11 @@ const dias = [
                 personagem: "Narrador",
                 fala: "Eles retornaram para casa e Matt estava tão eufórico e inquieto com toda aquela situação que não conseguia parar quieto em um lugar mesmo sentindo algumas dores. "
             },
+            ]
+    },
+    {
+        backgroundPadrao: "CasaMatt.jpg",
+        cenas: [
             {
                 tipo: "fala",
                 img1: Gaia.GaiaNormal,
@@ -1202,7 +1222,7 @@ const dias = [
         ]
     },
     {
-        backgroundPadrao: "background1.png",
+        backgroundPadrao: "CasaMatt.jpg",
         cenas: [
             {
                 tipo: "fala",
@@ -1437,36 +1457,36 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Alunos.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora",
                 fala: "Muito bom dia queridos alunos. "
             },
             {
                 tipo: "fala",
-                "img1": "Alunos.png",
-                "img2": "Professora.png",
+                img1: Matt.MattNormal,
+                img2: Professora.ProfessoraNormal,
                 personagem: "Alunos",
                 fala: "Bom dia professora. "
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Alunos.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora",
                 fala: "Animados para a festa de final de ano?"
             },
             {
                 tipo: "fala",
-                "img1": "Alunos.png",
-                "img2": "Professora.png",
+                img1: Matt.MattNormal,
+                img2: Professora.ProfessoraNormal,
                 personagem: "Alunos",
                 fala: "Siiim."
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Alunos.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: " Professora",
                 fala: "Que bom. Vejamos, parece que temos um aluno novo aqui conosco. Quer se apresentar querido?"
             },
@@ -1477,8 +1497,8 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Professora.png",
+                img1: Matt.MattNormal,
+                img2: Professora.ProfessoraNormal,
                 personagem: "Matt",
                 fala: "É… bem… claro, claro. "
             },
@@ -1489,8 +1509,8 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Matt.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora",
                 fala: "Venha aqui para frente querido, não seja tímido. "
             },
@@ -1501,50 +1521,50 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Matt.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora",
                 fala: "Deixe-me ver aqui… Matt certo? Nos conte de onde você é e algumas coisas sobre você Matt. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Professora.png",
+                img1: Matt.MattNormal,
+                img2: Professora.ProfessoraNormal,
                 personagem: "Matt",
                 fala: "Bom, eu… venho do Brasil e…"
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Matt.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora",
                 fala: "Olha só, temos um estudante estrangeiro turma. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Professora.png",
+                img1: Matt.MattNormal,
+                img2: Professora.ProfessoraNormal,
                 personagem: "Matt",
                 fala: "Bem, é… eu me mudei recentemente para cá é ainda estou me adaptando com tudo por aqui. "
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Matt.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora",
                 fala: "Que legal Matt. Seja bem vindo a escola e a cidade e aproveite bastante. Mais alguma coisa que queira nos contar sobre você?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Professora.png",
+                img1: Matt.MattNormal,
+                img2: Professora.ProfessoraNormal,
                 personagem: "Matt",
                 fala: "Não, não. Só isso mesmo."
             },
             {
                 tipo: "fala",
-                "img1": "Professora.png",
-                "img2": "Matt.png",
+                img1: Professora.ProfessoraNormal,
+                img2: Matt.MattNormal,
                 personagem: "Professora ",
                 fala: "Uma salva de palmas para nosso novo aluno. "
             },
@@ -1574,8 +1594,8 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Muito prazer Matt. Sou Júnior. É muito legal ter alguém de outro pais aqui. "
             },
@@ -1600,64 +1620,64 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Junior",
                 fala: "Cara, ficou sabendo do que aconteceu com o Andre?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Não, o que aconteceu com ele? Ainda não conheci todo mundo. "
             },
             {
                 tipo: "fala",
-                "img1": "Lis.png",
-                "img2": "Junior.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Junior.JuniorNormal,
                 personagem: " Aluna desconhecida",
                 fala: "Junior você não consegue esquecer esse assunto não é?"
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Lis.png",
+                img1: Junior.JuniorNormal,
+                img2: Elisabeth.ElisabethNormal,
                 personagem: "Júnior",
                 fala: "Poxa Elisabeth, não é toda vez que um motoqueiro misterioso aparece na cidade. "
             },
             {
                 tipo: "fala",
-                "img1": "Lis.png",
-                "img2": "Junior.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Elisabeth",
                 fala: "Eu me esqueci que você é fissurado em ficção científica. Você acha mesmo que esse motoqueiro seja de outro planeta?"
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Lis.png",
+                img1: Junior.JuniorNormal,
+                img2: Elisabeth.ElisabethNormal,
                 personagem: "Junior",
                 fala: "Com toda certeza. Pela descrição do André e das outras testemunhas a tecnologia dele é surpreendente. "
             },
             {
                 tipo: "fala",
-                "img1": "Lis.png",
-                "img2": "Junior.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Elisabeth",
                 fala: "Não parou para pensar que ele pode ser um doido varrido ou algum assassino de aluguel muito perigoso?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Lis.png",
+                img1: Matt.MattNormal,
+                img2: Elisabeth.ElisabethNormal,
                 personagem: "Matt",
                 fala: "Ou ele pode ser um simples cara que entende de tecnologia e construiu a própria moto."
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Isso seria irado. "
             },
@@ -1678,36 +1698,36 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Ai Júnior. Você e a Elisabeth… vocês são…? "
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Ah não, não. Somos só amigos. Por mais que ache ela engraçada, charmosa, linda, fofa…"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Tá legal. Saquei o que você quis dizer. E por que você não fala com ela ou sei lá oque?"
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Ah… bom… é que…"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Eu entendi. Não se preocupe. Tentarei te ajudar, caro amigo."
             },
@@ -1718,8 +1738,8 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Lis.png",
-                "img2": "Matt.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Matt.MattNormal,
                 personagem: "Elisabeth ",
                 fala: "Aí nerds, trouxe um pessoal para almoçar com a gente. "
             },
@@ -1735,22 +1755,22 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Desconhecida",
                 fala: "É, Matt não é?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 personagem: "Matt",
                 fala: "É… isso, isso. Matt. E você, ou melhor, vocês são…?"
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Eu sou Emily. Estas aqui são Kayla, Michelle e Stephanie. "
             },
@@ -1766,8 +1786,8 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 personagem: "Matt",
                 fala: "Na verdade eu venho de outra dimensão. Mais precisamente de um “mundo entre mundos”. E eu vim parar aqui através de um portal luminoso e a única forma de voltar para a minha dimensão é através de um disco que eu carrego na mochila. "
             },
@@ -1778,85 +1798,85 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Tá legal viajante interdimensional. Você poderia nos mostrar esse disco?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 personagem: "Matt",
                 fala: "Hmm… eu poderia, mas infelizmente está tecnologia está anos à frente. Pode ser demais para vocês, meros mortais. "
             },
             {
                 tipo: "fala",
-                "img1": "Stephanie.png",
-                "img2": "Matt.png",
+                img1: Stephanie.StephanieNormal,
+                img2: Matt.MattNormal,
                 personagem: "Stephanie",
                 fala: "Esse novato é hilário. Mas mudando de assunto um pouquinho, vocês vão na minha festa no lago sexta não vão?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Stephanie.png",
+                img1: Matt.MattNormal,
+                img2: Stephanie.StephanieNormal,
                 personagem: "Matt",
                 fala: "Festa? Que festa?"
             },
             {
                 tipo: "fala",
-                "img1": "Kayla.png",
-                "img2": "Matt.png",
+                img1: Kayla.KaylaNormal,
+                img2: Matt.MattNormal,
                 personagem: "Kayla",
                 fala: "A Stephanie aqui vai dar uma de suas famosas festas. Todos da escola vão. "
             },
             {
                 tipo: "fala",
-                "img1": "Stephanie.png",
-                "img2": "Kayla.png",
-                personagem: " Stephanie",
+                img1: Stephanie.StephanieNormal,
+                img2: Kayla.KaylaNormal,
+                personagem: "Stephanie",
                 fala: "Corrigindo, da cidade."
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Vai ser bem legal pra você conhecer o pessoal e a cidade Matt. "
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Bom, acho que infelizmente não vou poder ir pessoal. Meus pais vão viajar e tenho que cuidar da casa. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Tô com o Júnior. Se ele não vai eu não vou. Ficaremos de guarda a noite toda. "
             },
             {
                 tipo: "fala",
-                "img1": "Lis.png",
-                "img2": "Junior.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Elisabeth",
                 fala: "Ohhh que fofinho, eles se conheceram hoje e já são melhores amigos inseparáveis. "
             },
             {
                 tipo: "fala",
-                "img1": "Stephanie.png",
-                "img2": "Lis.png",
+                img1: Stephanie.StephanieNormal,
+                img2: Elisabeth.ElisabethNormal,
                 personagem: "Stephanie",
                 fala: "Qual é gente. Junior, até a Elisabeth vai. E olha que ela é quase uma nerd que nem vocês dois. "
             },
             {
                 tipo: "fala",
-                "img1": "Lis.png",
-                "img2": "Stephanie.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Stephanie.StephanieNormal,
                 personagem: "Elisabeth",
                 fala: "Ei!"
             },
@@ -1996,7 +2016,7 @@ const dias = [
         ]
     },
     {
-        backgroundPadrao: "background1.png",
+        backgroundPadrao: "CasaMatt.jpg",
         cenas: [
             {
                 tipo: "narrador",
@@ -2015,29 +2035,29 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Cara, você conheceu a Emily não tem nem uma semana. Como você já esta gostando dela?"
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Eu? Gostando dela? Quem que te falou isso? Eu disse isso? Nah, somos só amigos. Assim como você e a Elisabeth. "
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Tá legal, tá legal. Não precisa apelar também. Mas eu conheço a Lis já tem bastante tempo. E você e a Emily tem apenas alguns dias. Mas tá na cara que rola um clima entre vocês. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "É… talvez."
             },
@@ -2068,15 +2088,15 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Eai cara. Gostei da sua casa. Acho que nunca vim aqui antes. Bora lá? A gente vai se atrasar. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Vamos, vamos sim. "
             },
@@ -2087,8 +2107,8 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 personagem: "Junior",
                 fala: "Cara, tudo bem? Nunca te vi para baixo desse jeito."
             },
@@ -2129,36 +2149,36 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Stephanie.png",
-                "img2": "Junior.png",
+                img1: Stephanie.StephanieNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Stephanie",
                 fala: "Olha só quem resolveu aparecer. E chegou em grande estilo."
             },
             {
                 tipo: "fala",
-                "img1": "Elisabeth.png",
-                "img2": "Matt.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Matt.MattNormal,
                 personagem: "Elisabeth",
                 fala: "Achei que os nerds ficassem entocados no quarto fazendo coisas de nerd, mas pelo visto eles tem vida social."
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 personagem: "Matt",
                 fala: "Cara, que recepção calorosa essa. "
             },
             {
                 tipo: "fala",
-                "img1": "Junior.png",
-                "img2": "Lis.png",
+                img1: Junior.JuniorNormal,
+                img2: Elisabeth.ElisabethNormal,
                 personagem: "Junior",
                 fala: "Pelo menos a gente veio. "
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Sentem aqui com a gente. "
             },
@@ -2174,92 +2194,92 @@ const dias = [
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Tá legal, Matt, sua vez. Qual seu filme preferido. "
             },
             {
                 tipo: "fala",
-                "img1": "Stephanie.png",
-                "img2": "Emily.png",
+                img1: Stephanie.StephanieNormal,
+                img2: Emily.EmilyNormal,
                 personagem: "Stephanie",
                 fala: "Tenho certeza que deve ser alguma coisa beeeem nerd. "
             },
             {
                 tipo: "fala",
-                "img1": "Kayla.png",
-                "img2": "Stephanie.png",
+                img1: Kayla.KaylaNormal,
+                img2: Stephanie.StephanieNormal,
                 personagem: "Kayla",
                 fala: "Eu concordo com a Steph.\n"
             },
             {
                 tipo: "fala",
-                "img1": "Michelle.png",
-                "img2": "Kayla.png",
+                img1: Michelle.MichelleNormal,
+                img2: Kayla.KaylaNormal,
                 personagem: "Michelle",
                 fala: "Assino em baixo. "
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Quietas deixem ele falar. Anda Matt, fale logo antes que elas continuem. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 personagem: "Matt",
                 fala: "Bom, o meu filme preferido é Tron: o Legado, e sim, é um filme de ficção científica. "
             },
             {
                 tipo: "fala",
-                "img1": "Elisabeth.png",
-                "img2": "Matt.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Matt.MattNormal,
                 personagem: "Elisabeth",
                 fala: "Tron? Esse nunca vi. Deixa eu pesquisar aqui."
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Lis.png",
+                img1: Matt.MattNormal,
+                img2: Elisabeth.ElisabethNormal,
                 personagem: "Matt",
                 fala: "Ah, não precisa, muito improvável que vá achar. É um filme do lugar de onde eu venho. "
             },
             {
                 tipo: "fala",
-                "img1": "Elisabeth.png",
-                "img2": "Matt.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Matt.MattNormal,
                 personagem: "Elisabeth",
                 fala: "Hm, que estranho, não achei nada mesmo."
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Qual a história dele? "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 personagem: "Matt",
                 fala: "Ah, é sobre um garoto que o pai desapareceu em um mundo digital que ele mesmo criou. O portal de entrada e saída daquele mundo consumia muita energia. Ai, alguns programas se voltaram contra ele e ele não conseguiu sair. Passou cerca de 20 anos. "
             },
             {
                 tipo: "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 personagem: "Emily",
                 fala: "Nossa, é bem triste. "
             },
             {
                 tipo: "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 personagem: "Matt",
                 fala: "Um pouco."
             },
@@ -2280,29 +2300,29 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                "img1": Gaia.GaiaNormal,
+                "img2": Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Matt, não tenho boas notícias. Tem algo muito errado com o sistema da Grade. Preciso de você aqui o mais rápido que puder. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                "img1": Matt.MattNormal,
+                "img2": Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "O que é Gaia?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                "img1": Gaia.GaiaNormal,
+                "img2": Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Ainda não sei, preciso da sua ajuda para analisar os dados. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                "img1": Matt.MattNormal,
+                "img2": Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Já estou indo Gaia."
             },
@@ -2313,57 +2333,57 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Matt, tudo bem? Você parece inquieto."
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Ah, claro, claro só uns probleminhas lá em casa. Problema de mudança, nada grave.\nJúnior, se importaria de pegar carona com alguém?"
             },
             {
                 "tipo": "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Junior",
                 "fala": "Não, não Matt, tranquilo eu me viro. "
             },
             {
                 "tipo": "fala",
-                "img1": "Junior.png",
-                "img2": "Lis.png",
+                img1: Junior.JuniorNormal,
+                img2: Elisabeth.ElisabethNormal,
                 "personagem": "Elisabeth",
                 "fala": "Eu te levo, sem problemas. "
             },
             {
                 "tipo": "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Junior",
                 "fala": "Valeu Lis. Você tá bem Matt? Precisa de alguma ajuda?"
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Junior.png",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
                 "personagem": "Matt",
                 "fala": "Não, tudo certo irmão. Não se preocupe. "
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Tem certeza?"
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Tenho sim. Valeu pela tarde gente. Até mais."
             },
@@ -2384,57 +2404,57 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Gaia? Gaia? O que foi? O que aconteceu com a Grade. "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Matt, eu não sei. Os dados indicam erros graves no sistema de gerenciamento central. Não consigo abrir o portal de volta para a Grade. Os erros não param de aparecer e eu estou começando a ficar com medo."
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Ai caramba. Isso não é nada bom. Mas a gente precisa se acalmar e resolver. Qual o principal erro?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Não tem um erro principal. São vários, inúmeros. Talvez tenha tido uma queda de energia na sua realidade ou alguém derramou água no computador eu não sei. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Tá legal, tá legal. Ao trabalho então. Acha que consegue reiniciar o sistema daqui? Talvez resolva. "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "É bem arriscado. A conexão é instável e fraca e posso perdê-la. Mas talvez resolva. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Isole está esta subdivisão ou seja lá o que for este lugar do sistema principal da Grade e redirecione uma parte da energia para ela. Depois reinicie o sistema de gerenciamento central da Grade. "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Certo, lá vamos nós. "
             },
@@ -2445,81 +2465,86 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Funcionou?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Eu… eu não sei. Talvez. Os erros sumiram, por enquanto. Não consigo rodar um diagnóstico completo daqui. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Consegue abrir o portal de volta?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "…"
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Gaia?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Não."
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Então nós…?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Sim. Por enquanto pelo menos."
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Que maravilha. Tá, não vamos nos precipitar. Só temos que esperar certo? Talvez ainda esteja reiniciando algumas partes. "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Talvez. Mas estamos seguros por aqui. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Bom, o que nós resta é esperar então. "
             },
+        ]
+    },
+    {
+        backgroundPadrao: "CasaMatt.jpg",
+        cenas: [
             {
                 "tipo": "narrador",
                 "personagem": "Narrador",
@@ -2562,36 +2587,36 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "É… Emily… por um acaso você teria algum compromisso para o final de semana a noite?"
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Às 19. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "O que?"
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Me encontra na minha casa às 19. No sábado. Não se atrase."
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "É… tá legal. Estarei pontualmente às 19. "
             },
@@ -2652,15 +2677,15 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Gostaria de…?"
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "É claro. "
             },
@@ -2676,22 +2701,22 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Olha, não imaginava que você poderia ficar mais linda do que já é."
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Digo o mesmo de você. Nunca te vi tão arrumado. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Haha, essa foi boa. "
             },
@@ -2727,36 +2752,36 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Matt? Tudo bem? O que houve?"
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Eu… eu preciso atender. Mas aqui está muito barulhento. "
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Podemos ir lá pra fora. Eu vou com você. "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Não precisa Emily, sério. "
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Precisa sim, vamos. "
             },
@@ -2767,8 +2792,8 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Gaia. Sou eu. Pode falar. "
             },
@@ -2779,113 +2804,113 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Lis.png",
-                "img2": "Emily.png",
+                img1: Elisabeth.ElisabethNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Elisabeth",
                 "fala": "Emily, por que você e o Matt saíram correndo desse jeito? Está tudo bem?"
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Lis.png",
+                img1: Emily.EmilyNormal,
+                img2: Elisabeth.ElisabethNormal,
                 "personagem": "Emily",
                 "fala": "Não sei, Matt recebeu uma ligação assim como naquele dia da festa no lago a alguns meses. "
             },
             {
                 "tipo": "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Junior",
                 "fala": "Ah não. "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Matt… ?"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Matt? Você me ouve?"
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Sim, sim. Estou ouvindo, com bastante chiado, mas ouço. "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Está tudo desmoronando Matt…"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Tudo… "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "e eu não… "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "pude… prever… "
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "me desculpe."
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Gaia, o que está desmoronando? "
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Gaia?"
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Gaia!"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "A"
             },
             {
                 "tipo": "fala",
-                "img1": "GAIA.png",
-                "img2": "Matt.png",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Gaia",
                 "fala": "Grade"
             },
@@ -2901,29 +2926,29 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "A gente vai com você."
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Não, não. É arriscado."
             },
             {
                 "tipo": "fala",
-                "img1": "Junior.png",
-                "img2": "Matt.png",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Matt",
                 "fala": "Cara, a gente não vai deixar você ir sozinho. "
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Nem adianta tentar fazer a gente mudar de ideia. "
             },
@@ -2944,8 +2969,8 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "GAIA.png",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
                 "personagem": "Matt",
                 "fala": "Gaia? Gaia! Onde você está? "
             },
@@ -2961,20 +2986,286 @@ const dias = [
             },
             {
                 "tipo": "fala",
-                "img1": "Matt.png",
-                "img2": "Emily.png",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
                 "personagem": "Matt",
                 "fala": "Pessoal, não acho que seja seguro vocês entrarem. Por favor, fiquem aqui. "
             },
             {
                 "tipo": "fala",
-                "img1": "Emily.png",
-                "img2": "Matt.png",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
                 "personagem": "Emily",
                 "fala": "Matt, a gente não vai ficar aqui enquanto você entra por esse portal misterioso. E se você não voltar?"
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
+                "personagem": "Matt",
+                "fala": "Não é só disso que eu tenho medo. Mas eu preciso. "
+            },
+            {
+                "tipo": "fala",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Emily",
+                "fala": "Nós vamos com você então. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Por mais que Matt quisesse proteger os amigos, eles estavam obstinados a irem com ele. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Ao atravessarem, Gaia estava no meio da sala cercada de diversos hologramas vermelhos. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "A cidade, vista da grande janela, estava entrando em colapso. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Prédios caindo, programas tentando fugir e sendo apagados para sempre. \n"
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "O chão tremia algumas vezes e as luzes piscavam constantemente. "
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
+                "personagem": "Matt",
+                "fala": "Gaia, o que está acontecendo?"
+            },
+            {
+                "tipo": "fala",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Gaia",
+                "fala": "Matt está tudo desmoronando. Eu não pude prever. Eu não consegui evitar. O sistema está todo bagunçado. "
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
+                "personagem": "Matt",
+                "fala": "A gente dá um jeito Gaia, sempre damos. "
+            },
+            {
+                "tipo": "fala",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Gaia",
+                "fala": "Matt, não é tão simples. O tempo esta se esgotando. A cada segundo que passamos aqui neste estado mais o tempo passa na sua realidade. Precisamos apagar a Grade. Não temos escolha. Se permanecer assim, não sei quanto tempo irá se passar. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Matt sabia que teria que tomar uma decisão. Todos os seus amigos observavam aquele lugar intrigados e preocupados. Principalmente Emily. "
+            },
+            {
+                "tipo": "fala",
+                img1: Emily.EmilyNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Emily",
+                "fala": "Então era verdade? Você é mesmo de outra realidade. "
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Emily.EmilyNormal,
+                "personagem": "Matt",
+                "fala": "Sim. Mas o mais grave não é isso. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Matt, mesmo sem tempo, explicou sobre tudo. Principalmente o fato de que eles poderiam não ser reais e apenas programas dentro de um computador. Mas foi quando Matt explicou que tudo poderia ter saído da mente dele e que eles existiam na sua realidade, toda a situação piorou. "
+            },
+            {
+                "tipo": "fala",
+                img1: Stephanie.StephanieNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Stephanie",
+                "fala": "Todos ficaram com raiva, tristes e alguns choraram. Exceto Júnior que ainda acreditava ser real, e Emily que ainda amava e confiava em Matt."
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
+                "personagem": "Matt",
+                "fala": "Vocês precisam ir embora, agora. Não é seguro. Ficarei aqui e tentarei consertar o sistema. "
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
+                "personagem": "Matt",
+                "fala": "Junior, fique com isto. Para se lembrar de mim, caso aconteça alguma coisa. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Matt segurou o seu disco com as duas mãos e criou uma cópia dele para Júnior. Ele entregou, agradeceu o amigo e se despediu.  "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Matt olhou para Emily. Ele sabia que se despedir dela não seria fácil. Eles se olharam e Matt sentiu um profundo aperto em seu peito vendo as lágrimas de Emily escorrendo pelo seu rosto. \n"
+            },
+            {
+                "tipo": "fala",
+                img1: Stephanie.StephanieNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Stephanie",
+                "fala": "Vamos pessoal. Deixem ele. "
+            },
+            {
+                "tipo": "fala",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Junior",
+                "fala": "Não. Eu não vou deixar meu melhor amigo e não, eu não acredito que eu seja um mero programa. Matt, você me explicou que o disco consegue ferir e apagar programas na Grade, certo?"
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Junior.JuniorNormal,
+                "personagem": "Matt",
+                "fala": "Júnior, nem ouse…"
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Era tarde. Júnior ativou o disco e passou aquele feixe de luz em sua mão. "
+            },
+            {
+                "tipo": "narrador",
+                "personagem": "Narrador",
+                "fala": "Ele não se transformou em pequenos cubos de pixels, como deveria acontecer aos programas quando eram deletados. Junior teve apenas um longo corte na mão. "
+            },
+            {
+                "tipo": "fala",
+                img1: Junior.JuniorNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Junior",
+                "fala": "Viu? Eu não disse? Nós somos reais. "
+            },
+            {
+                "tipo": "fala",
+                img1: Gaia.GaiaNormal,
+                img2: Matt.MattNormal,
+                "personagem": "Gaia",
+                "fala": "Isso é… impressionante. "
+            },
+            {
+                "tipo": "fala",
+                img1: Matt.MattNormal,
+                img2: Gaia.GaiaNormal,
+                "personagem": "Matt",
+                "fala": "Matt, talvez ainda haja uma chance, eu consegui estabilizar as conexões de ambos os lados. Mas ela não irá se sustentar por muito tempo. Precisa decidir o que fazer"
+            },
+        ]
+    },
+    {
+        backgroundPadrao: "House.jpg",
+        cenas: [
+            {
+                "tipo": "opcao",
+                "pergunta": "Ir embora ou ficar?",
+                "opcoes": [
+                    {
+                        "texto": "Voltar para sua realidade.",
+                        background: "House.jpg",
+                        final: "finalRenegade",
+                        "resposta": "O chão tremia cada vez mais. Matt pediu para que todos voltassem para sua realidade pois ele não pertencia aquele lugar e precisava voltar para sua casa. Eles obedeceram e Matt se despediu de Júnior e principalmente de Emily. Ele correu até o portal de volta para sua realidade enquanto toda a Grade se despedaçava."
+                    },
+                    {
+                        "texto": "Ficar com seus amigos.",
+                        background: "House.jpg",
+                        final: "finalCruelSummer",
+                        "resposta": "Matt decidiu ficar com seus amigos naquele novo mundo. Ao atravessarem o portal de volta, ele se fechou de uma vez por todas. Gaia ainda permaneceu com eles e ali, Matt, Gaia e Emily iriam ficara por toda a sua vida."
+                    }
+                ]
             }
         ]
     }
 ];
 
-export default dias;
+const finalRenegade = [
+    "Matt era um garoto simples. Vivia em uma cidade grande em Minas Gerais. Tinha uma vida normal, com amigos, faculdade e familia. Morava com sua mãe. Ela sabia da Grade e que Matt sempre entrava lá para fazer alguma coisa. Quando os dias foram passando e o filho não retornou, ela começou a se preocupar. Dias e semanas se passaram e o garoto continuava sumido. Sem ligaçoes, noticias, nada. Matt foi dado como desaparecido alguns meses depois. Sua mãe chorava quase todas as noites por não saber onde o filho estava. Tudo isso por que ele decidiu ficar em uma realidade que não era a sua. Tudo isso por que eu escolhi uma realidade que achava ser melhor. Tudo... por minha culpa.",
+
+    "The Grid - Renegade",
+
+    "Elenco",
+
+    "Matt — ???",
+    "GAIA — Saguira (Destiny 2)",
+    "Júnior — Jacob Batalon",
+    "Elisabeth — Jenna Ortega",
+    "Emily — Madison Pettis",
+    "Kayla — Piper Curda",
+    "Michelle — Natasha Behnam",
+    "Stephanie — Lizzie Broadway",
+    "André — Nadji Jeter",
+    "Pai — Chris Rock",
+    "Narrador — ???",
+
+    "Soundtrack",
+
+    "Renegade — Axwell / Ingrosso",
+    "Cruel Summer — Crystal Skies",
+    "End of Line — Daft Punk",
+    "The Grid — Daft Punk",
+
+    "Directed by Matheus 'Matt' Carvalho",
+    "Written by Matheus 'Matt' Carvalho",
+    "Produced by Matheus 'Matt' Carvalho",
+
+    "Flynn Lives"
+];
+
+const finalCruelSummer = [
+    "Matt era um garoto simples. Vivia em uma cidade grande em Minas Gerais. Tinha uma vida normal, com amigos, faculdade e familia. Morava com sua mãe. Ela sabia da Grade e que Matt sempre entrava lá para fazer alguma coisa. Quando Matt retornou da Grade após alguns dias, ele nunca mais foi o mesmo. Passou dias e noites tentando voltar para lá e consertar as coisas. Mas nada do que fazia dava certo. Dias e meses se passaram e Matt mudou tanto que ninguem o reconhecia. Ele só falava de uma coisa: consertar a Grade. Aquele, foi realmente, um longo e cruel verão para mim.",
+    "The Grid - Cruel Summer",
+
+    "Elenco",
+
+    "Matt — ???",
+    "GAIA — Saguira (Destiny 2)",
+    "Júnior — Jacob Batalon",
+    "Elisabeth — Jenna Ortega",
+    "Emily — Madison Pettis",
+    "Kayla — Piper Curda",
+    "Michelle — Natasha Behnam",
+    "Stephanie — Lizzie Broadway",
+    "André — Nadji Jeter",
+    "Pai — Chris Rock",
+    "Narrador — ???",
+
+    "Soundtrack",
+
+    "Renegade — Axwell / Ingrosso",
+    "Cruel Summer — Crystal Skies",
+    "End of Line — Daft Punk",
+    "The Grid — Daft Punk",
+
+    "Directed by Matheus 'Matt' Carvalho",
+    "Written by Matheus 'Matt' Carvalho",
+    "Produced by Matheus 'Matt' Carvalho",
+
+    "Flynn Lives"
+];
+
+export default {
+    dias,
+    finalRenegade,
+    finalCruelSummer
+};

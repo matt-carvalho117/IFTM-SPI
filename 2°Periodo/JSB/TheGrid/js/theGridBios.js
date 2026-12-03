@@ -7,7 +7,7 @@ let i = 0;
 let flagFinalizarTestes;
 
 function iniciarBios(){
-     flagFinalizarTestes = setInterval(testes, 1);
+     flagFinalizarTestes = setInterval(testes, 50);
 }
 
 function testes(){
@@ -19,12 +19,12 @@ function testes(){
         i++;
     }else{
         clearInterval(flagFinalizarTestes);
-        //Cria os elentos script que serão carregados
+      
         let loginScript = document.createElement("script");
         let menuScript = document.createElement("script");
         let theGridExe = document.createElement("script");
        
-        //Configuracoes de cada arquivo
+
         loginScript.src = "js/login.js";
         loginScript.defer = true;
         loginScript.type = "module";
@@ -37,11 +37,11 @@ function testes(){
         theGridExe.defer = true;
         theGridExe.type = "module";
 
-        //Carregamento dos scripts no index
+      
         document.head.append(loginScript);
         document.head.append(menuScript);
         document.head.append(theGridExe);
-        setTimeout(function(){trocarTela("terminal","login")}, 1); 
+        setTimeout(function(){trocarTela("terminal","login")}, 2000); 
     }
 }
 

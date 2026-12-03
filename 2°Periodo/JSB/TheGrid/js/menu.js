@@ -13,14 +13,23 @@ function menu() {
 
 
     if (progressoJogador.primeiraVez == true) {
+        document.getElementById("btnTrofeus").hidden = true;
+        let campoTrofeus = document.getElementById("campoTrofeus");
+        campoTrofeus.hidden = true;
+    } else {
         let btnTrofeus = document.getElementById("btnTrofeus");
+
         btnTrofeus.hidden = false;
-        btnTrofeus.addEventListener("click", function (){exibirTrofeus(progressoJogador)});
+        campoTrofeus.hidden = true;
+        btnTrofeus.addEventListener("click", function () {
+            exibirTrofeus(progressoJogador);
+        });
     }
 }
 
 function exibirTrofeus(progressoJogador) {
     let campoTrofeus = document.getElementById("campoTrofeus");
+    campoTrofeus.hidden = false;
     let trofeus = document.createElement("p");
     trofeus.textContent = progressoJogador.trofeus;
     campoTrofeus.appendChild(trofeus);

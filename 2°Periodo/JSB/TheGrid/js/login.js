@@ -172,6 +172,7 @@ function pularIntro() {
     clearTimeout(timer47000);
 
     audio.musicaIntro.stop();
+    audio.menu.play();
     menu();
     trocarTela("intro", "menu");
 }
